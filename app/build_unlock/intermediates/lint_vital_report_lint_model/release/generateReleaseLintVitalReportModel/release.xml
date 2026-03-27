@@ -1,0 +1,32 @@
+<variant
+    name="release"
+    package="com.example.siva"
+    minSdkVersion="24"
+    targetSdkVersion="34"
+    mergedManifest="build_unlock\intermediates\merged_manifest\release\AndroidManifest.xml"
+    manifestMergeReport="build_unlock\outputs\logs\manifest-merger-release-report.txt"
+    proguardFiles="build_unlock\intermediates\default_proguard_files\global\proguard-android.txt-8.2.2"
+    partialResultsDir="build_unlock\intermediates\lint_vital_partial_results\release\out">
+  <buildFeatures
+      viewBinding="true"
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\release\java;src\main\kotlin;src\release\kotlin"
+        resDirectories="src\main\res;src\release\res"
+        assetsDirectories="src\main\assets;src\release\assets"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="build_unlock\intermediates\javac\release\classes;build_unlock\tmp\kotlin-classes\release;build_unlock\kotlinToolingMetadata;build_unlock\intermediates\compile_and_runtime_not_namespaced_r_class_jar\release\R.jar"
+      type="MAIN"
+      applicationId="com.example.siva"
+      generatedSourceFolders="build_unlock\generated\ap_generated_sources\release\out;build_unlock\generated\data_binding_base_class_source_out\release\out"
+      generatedResourceFolders="build_unlock\generated\res\resValues\release"
+      desugaredMethodsFiles="C:\Users\vimal\.gradle\caches\9.0-milestone-1\transforms\d378b03cb531616b990bcdeb0ca8f95e\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

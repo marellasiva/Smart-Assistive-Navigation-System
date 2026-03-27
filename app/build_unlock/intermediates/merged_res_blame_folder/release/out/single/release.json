@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.siva.app-merged_res-36:/drawable_sensor_indicator.xml.flat",
+        "source": "com.example.siva.app-main-37:/drawable/sensor_indicator.xml"
+    },
+    {
+        "merged": "com.example.siva.app-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "com.example.siva.app-main-37:/layout/activity_main.xml"
+    }
+]

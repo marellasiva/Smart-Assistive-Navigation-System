@@ -1,0 +1,68 @@
+========================================
+Complete Project Structure
+========================================
+
+ObstacleWarningApp/
+│
+├── app/
+│   ├── build.gradle                    (app-level build config)
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/com/example/obstaclewarning/
+│           │   ├── MainActivity.kt
+│           │   ├── ObjectDetectorHelper.kt
+│           │   ├── DangerAnalyzer.kt
+│           │   └── OverlayView.kt
+│           ├── res/
+│           │   ├── layout/
+│           │   │   └── activity_main.xml
+│           │   └── values/
+│           │       ├── strings.xml
+│           │       └── styles.xml
+│           └── assets/
+│               └── README.txt          (model download instructions)
+│               └── [MODEL_FILE].tflite (download and place here)
+│
+├── build.gradle                        (root-level build config)
+├── settings.gradle
+├── gradle.properties
+├── gradlew / gradlew.bat
+│
+├── README.md                           (project overview)
+├── SETUP_INSTRUCTIONS.md                (setup guide)
+└── PROJECT_SETUP.md                    (detailed setup)
+
+========================================
+File Locations Reference
+========================================
+
+Kotlin Source Files:
+  app/src/main/java/com/example/obstaclewarning/
+
+Layout Files:
+  app/src/main/res/layout/
+
+Resource Files:
+  app/src/main/res/values/
+
+Model File Location:
+  app/src/main/assets/
+
+Build Configuration:
+  app/build.gradle
+  build.gradle (root)
+  settings.gradle
+
+========================================
+Package Name
+========================================
+
+Package: com.example.obstaclewarning
+
+Change this in:
+- AndroidManifest.xml
+- All .kt files
+- build.gradle (namespace)
+
+========================================

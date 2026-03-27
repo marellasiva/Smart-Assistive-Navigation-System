@@ -1,0 +1,1 @@
+// File cleared - Currency feature removed
