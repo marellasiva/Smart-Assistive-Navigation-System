@@ -1,0 +1,67 @@
+# Gradle cache and build files
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+captures/
+
+# Visual Studio Code
+.vscode/
+
+# Kotlin
+.kotlin/
+
+# Compiled Java files
+*.class
+
+# Android application packages
+*.apk
+*.aab
+*.ap_
+
+# Android generated files
+*.dex
+gen/
+bin/
+out/
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Signing keys and credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Crash reports
+hs_err_pid*
