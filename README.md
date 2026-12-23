@@ -13,8 +13,10 @@ AI-Powered Real-Time Obstacle Detection for Visually Impaired Users
 
 <p align="center">
   <a href="#-project-overview">Overview</a> •
+  <a href="#-application-screenshots">Screenshots</a> •
   <a href="#-key-features">Features</a> •
   <a href="#-technology-stack">Technologies</a> •
+  <a href="#-system-architecture">Architecture</a> •
   <a href="#-installation-and-setup">Installation</a>
 </p>
 
@@ -40,6 +42,47 @@ connection.
 
 ---
 
+## 📸 Application Screenshots
+
+The following screenshots from the project report illustrate
+the application's object detection interface in different
+real-world environments.
+
+<table align="center">
+  <tr>
+    <th align="center">Staircase</th>
+    <th align="center">Bench</th>
+    <th align="center">Traffic Light</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/stairs.jpeg" width="250" alt="Detection overlay on outdoor stairs"/>
+    </td>
+    <td align="center">
+      <img src="screenshots/bench.jpeg" width="250" alt="Detection overlay on an outdoor bench"/>
+    </td>
+    <td align="center">
+      <img src="screenshots/traffic-light.jpeg" width="250" alt="Detection overlay on a traffic signal"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">Outdoor Staircase</td>
+    <td align="center">Outdoor Furniture</td>
+    <td align="center">Traffic Signal</td>
+  </tr>
+</table>
+
+### Detection Highlights
+
+- **Staircase:** Detection overlay displayed over outdoor steps.
+- **Bench:** Detection overlay displayed around outdoor furniture.
+- **Traffic Light:** Detection overlay displayed around a traffic signal.
+
+The green bounding boxes illustrate the regions identified
+by the application during testing.
+
+---
+
 ## 🎯 Problem Statement
 
 Visually impaired individuals may experience difficulty
@@ -57,6 +100,7 @@ audio and haptic feedback.
 - Identify obstacles within the central detection zone.
 - Prioritize detected objects based on position and apparent size.
 - Generate spoken warnings and vibration alerts.
+- Perform machine learning inference directly on the device.
 
 ---
 
@@ -115,6 +159,18 @@ flowchart TD
     H --> I[Text-to-Speech Alert]
     H --> J[Vibration Feedback]
     D --> K[Visual Detection Overlay]
+
+    style A fill:#2563eb,color:#ffffff
+    style B fill:#2563eb,color:#ffffff
+    style C fill:#0891b2,color:#ffffff
+    style D fill:#ea580c,color:#ffffff
+    style E fill:#7c3aed,color:#ffffff
+    style F fill:#7c3aed,color:#ffffff
+    style G fill:#ca8a04,color:#ffffff
+    style H fill:#dc2626,color:#ffffff
+    style I fill:#15803d,color:#ffffff
+    style J fill:#15803d,color:#ffffff
+    style K fill:#0891b2,color:#ffffff
 ```
 
 ### Architecture Components
@@ -198,25 +254,37 @@ TensorFlow Lite model.
 ## 📂 Project Structure
 
 ```text
-app/
-└── src/
-    └── main/
-        ├── java/
-        │   └── com/
-        │       └── example/
-        │           └── obstaclewarning/
-        │               ├── MainActivity.kt
-        │               ├── ObjectDetectorHelper.kt
-        │               ├── DangerAnalyzer.kt
-        │               └── OverlayView.kt
-        │
-        ├── res/
-        │   ├── layout/
-        │   │   └── activity_main.xml
-        │   └── values/
-        │
-        └── assets/
-            └── *.tflite
+Smart-Assistive-Navigation-System/
+│
+├── app/
+│   └── src/
+│       └── main/
+│           ├── java/
+│           │   └── com/
+│           │       └── example/
+│           │           └── obstaclewarning/
+│           │               ├── MainActivity.kt
+│           │               ├── ObjectDetectorHelper.kt
+│           │               ├── DangerAnalyzer.kt
+│           │               └── OverlayView.kt
+│           │
+│           ├── res/
+│           │   ├── layout/
+│           │   │   └── activity_main.xml
+│           │   └── values/
+│           │
+│           └── assets/
+│               └── *.tflite
+│
+├── screenshots/
+│   ├── stairs.jpeg
+│   ├── bench.jpeg
+│   └── traffic-light.jpeg
+│
+├── build.gradle
+├── settings.gradle
+├── SETUP_INSTRUCTIONS.md
+└── README.md
 ```
 
 ### Source Code Explanation
@@ -229,6 +297,9 @@ app/
 | `OverlayView.kt` | Drawing detection results on the screen |
 | `activity_main.xml` | Application user interface |
 | `assets/` | TensorFlow Lite model storage |
+| `screenshots/` | Application demonstration images |
+| `build.gradle` | Project build configuration |
+| `SETUP_INSTRUCTIONS.md` | Additional setup instructions |
 
 ---
 
@@ -308,17 +379,6 @@ To demonstrate the application in a controlled environment:
 7. Move the object outside the central detection zone
    and observe the response.
 
-<!--
-Add screenshots after uploading them to the screenshots folder.
-
-## Application Screenshots
-
-| Home Screen | Object Detection | Warning System |
-|:-----------:|:----------------:|:--------------:|
-| ![Home](screenshots/home.png) | ![Detection](screenshots/detection.png) | ![Warning](screenshots/warning.png) |
-
--->
-
 ---
 
 ## 🧪 Testing Scenarios
@@ -351,6 +411,8 @@ recorded after testing on a physical device.
 | High-Priority Vibration | 500 ms |
 | Inference Mode | On-device |
 | Internet Requirement | No internet required for local inference |
+| Minimum Android Version | Android 7.0 |
+| Target SDK | API 34 |
 
 Actual performance may vary depending on device hardware,
 lighting conditions and the selected model.
@@ -369,6 +431,7 @@ lighting conditions and the selected model.
 - Android activity lifecycle management
 - Accessibility-focused application design
 - Offline machine learning inference
+- Resource and performance management
 
 ---
 
@@ -459,4 +522,8 @@ Dayananda Sagar University, Bengaluru
 
 <p align="center">
   <b>Building technology that improves accessibility and environmental awareness.</b>
+</p>
+
+<p align="center">
+  If you find this project useful, consider giving it a ⭐
 </p>
